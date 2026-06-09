@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jira</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://amluis.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-8]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-8">El precio de la tarifa siempre es el mismo sin importar el tipo de vehículo seleccionado</a>
+            <span class="subText">
+               Creada: 15/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10019-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    tarifa 2.png &nbsp;&nbsp;&nbsp;
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    tarifa 1.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>: Al seleccionar diferentes tipos de vehículos (lujo, estándar, etc.), el precio de la tarifa no cambia, a pesar de que los detalles del vehículo sí se actualizan.</p>
+
+<p><b>Evidencia del error</b>: El precio de la tarifa no varía al cambiar el tipo de vehículo.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha seleccionado diferentes tipos de vehículos.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Seleccionar diferentes tipos de vehículos en la pantalla de reserva.</li>
+	<li>Observar el precio de la tarifa.</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: El precio de la tarifa no cambia.</p>
+
+<p><b>Resultado esperado</b>: El precio de la tarifa debe cambiar según el tipo de vehículo seleccionado.</p>
+
+<p><b>Severidad</b>: Alta (afecta la precisión del costo de reserva)</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-7]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-7">&quot;El vehículo no se muestra en el mapa después de confirmar la reserva</a>
+            <span class="subText">
+               Creada: 15/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10018-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    auto no aparece en el mapa.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>Después de confirmar una reserva, el ícono del vehículo no aparece en el mapa, a pesar de que la ventana emergente indica que el vehículo está en camino.</p>
+
+<p><b>Evidencia del error</b>: El vehículo no aparece en el mapa tras la confirmación de la reserva.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha confirmado una reserva.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Confirmar una reserva.</li>
+	<li>Observar el mapa.</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: El vehículo no se muestra en el mapa.</p>
+
+<p><b>Resultado esperado</b>: El ícono del vehículo debería aparecer en el mapa para mostrar su localización.</p>
+
+<p><b>Severidad</b>: Alta (afecta la funcionalidad de localización del vehículo).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-6]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-6">La ventana &#39;Viaje cancelado&#39; no aparece tras cancelar el viaje</a>
+            <span class="subText">
+               Creada: 15/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10017-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>Al intentar cancelar un viaje, la ventana emergente que confirma la cancelación no se muestra debido a que el botón de "Cancelar" no funciona correctamente.</p>
+
+<p><b>Evidencia del error</b>: Tras hacer clic en "Cancelar", no aparece la ventana "Viaje cancelado".</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha intentado cancelar un viaje.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación.</li>
+	<li>Intentar cancelar un viaje.</li>
+	<li>Hacer clic en "Cancelar".</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: La ventana "Viaje cancelado" no aparece.</p>
+
+<p><b>Resultado esperado</b>: La ventana "Viaje cancelado" debe aparecer tras confirmar la cancelación.</p>
+
+<p><b>Severidad</b>: Alta (impide la confirmación de cancelación del viaje).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-5]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-5">&quot;La ventana &#39;¿Desea cancelar el viaje?&#39; no aparece al hacer clic en el botón Cancelar</a>
+            <span class="subText">
+               Creada: 15/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10016-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    Cancelar no interactiva.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+            <tr>
+            <td bgcolor="#f0f0f0" width="20%" valign="top">
+                <b>Enlaces de incidencias:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" class="noPadding">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" class="blank">
+                                            <tr>
+                            <td colspan="4" bgcolor="#f0f0f0">
+                                <b>Blocks</b><br/>
+                            </td>
+                        </tr>
+                                                                <tr>
+            <td>
+                is blocked by
+            </td>
+            <td>
+                <a href="https://amluis.atlassian.net/browse/URDT-4">
+                     URDT-4                 </a>
+            </td>
+            <td>
+                La ventana emergente &quot;Viaje cancelado...
+            </td>
+            <td>
+                Tareas por hacer
+            </td>
+        </tr>
+                                        </table>
+            </td>
+        </tr>
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>Al intentar cancelar un viaje, la ventana emergente que confirma si el usuario desea cancelar no aparece debido a que el botón "Cancelar" no genera ninguna interacción.</p>
+
+<p><b>Evidencia del error</b>: Al hacer clic en "Cancelar", no ocurre nada.</p>
+
+<p><b>Prioridad</b>: Alta.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha intentado cancelar un viaje.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación.</li>
+	<li>Intentar cancelar un viaje.</li>
+	<li>Hacer clic en "Cancelar".</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: La ventana emergente no aparece.</p>
+
+<p><b>Resultado esperado</b>: La ventana emergente debería aparecer para confirmar la cancelación.</p>
+
+<p><b>Severidad</b>: Alta (impide la confirmación del proceso de cancelación).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-4]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-4">La ventana emergente &quot;Viaje cancelado&quot; no aparece tras intentar cancelar el viaje en Google Chrome y Firefox</a>
+            <span class="subText">
+               Creada: 13/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10003-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    cancelar mozilla 2.png &nbsp;&nbsp;&nbsp;
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    cancelar chrome 2.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+            <tr>
+            <td bgcolor="#f0f0f0" width="20%" valign="top">
+                <b>Enlaces de incidencias:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" class="noPadding">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" class="blank">
+                                            <tr>
+                            <td colspan="4" bgcolor="#f0f0f0">
+                                <b>Blocks</b><br/>
+                            </td>
+                        </tr>
+                                    <tr>
+            <td>
+                blocks
+            </td>
+            <td>
+                <a href="https://amluis.atlassian.net/browse/URDT-5">
+                     URDT-5                 </a>
+            </td>
+            <td>
+                &quot;La ventana &#39;¿Desea cancelar el viaje...
+            </td>
+            <td>
+                Tareas por hacer
+            </td>
+        </tr>
+                                        <tr>
+            <td>
+                is blocked by
+            </td>
+            <td>
+                <a href="https://amluis.atlassian.net/browse/URDT-3">
+                     URDT-3                 </a>
+            </td>
+            <td>
+                 El botón &quot;Cancelar&quot; en la ventana em...
+            </td>
+            <td>
+                Tareas por hacer
+            </td>
+        </tr>
+                                        </table>
+            </td>
+        </tr>
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>: Al intentar cancelar un viaje, la ventana emergente que confirma la cancelación del viaje no se muestra.</p>
+
+<p><b>Evidencia del error</b>: Tras hacer clic en "Cancelar", no aparece la ventana emergente de confirmación de la cancelación.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha intentado cancelar un viaje.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación en Google Chrome o Firefox.</li>
+	<li>Intentar cancelar un viaje.</li>
+	<li>Hacer clic en "Cancelar".</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: La ventana "Viaje cancelado" no aparece.</p>
+
+<p><b>Resultado esperado</b>: La ventana "Viaje cancelado" debe aparecer para confirmar la cancelación.</p>
+
+<p><b>Severidad</b>: Alta (impide la confirmación de la cancelación del viaje).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-3]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-3"> El botón &quot;Cancelar&quot; en la ventana emergente de confirmación no es interactivo en Google Chrome y Firefox</a>
+            <span class="subText">
+               Creada: 13/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Highest
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10002-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome, resolución 800x600.</li>
+	<li>Navegador: Firefox, resolución 1920x1080.</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    cancelar chrome .png &nbsp;&nbsp;&nbsp;
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    cancelar mozilla.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+            <tr>
+            <td bgcolor="#f0f0f0" width="20%" valign="top">
+                <b>Enlaces de incidencias:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" class="noPadding">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" class="blank">
+                                            <tr>
+                            <td colspan="4" bgcolor="#f0f0f0">
+                                <b>Blocks</b><br/>
+                            </td>
+                        </tr>
+                                    <tr>
+            <td>
+                blocks
+            </td>
+            <td>
+                <a href="https://amluis.atlassian.net/browse/URDT-4">
+                     URDT-4                 </a>
+            </td>
+            <td>
+                La ventana emergente &quot;Viaje cancelado...
+            </td>
+            <td>
+                Tareas por hacer
+            </td>
+        </tr>
+                                                                    </table>
+            </td>
+        </tr>
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>En la ventana emergente "¿Seguro que quieres cancelar el viaje?", el botón "Cancelar" no genera ninguna acción ni detiene el proceso de cancelación.</p>
+
+<p><b>Evidencia del error</b>: Al hacer clic en el botón "Cancelar", no ocurre nada.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Ha intentado cancelar un viaje.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación en Google Chrome o Firefox.</li>
+	<li>Intentar cancelar un viaje.</li>
+	<li>Hacer clic en el botón "Cancelar".</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: El botón no genera ninguna acción.</p>
+
+<p><b>Resultado esperado</b>: Al hacer clic en "Cancelar", el proceso de cancelación debe detenerse.</p>
+
+<p><b>Severidad</b>: Alta (impide la funcionalidad de cancelación de viajes)</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-2]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-2"> El botón &quot;Reservar&quot; no muestra correctamente el texto en Google Chrome (800x600)</a>
+            <span class="subText">
+               Creada: 13/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10001-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome</li>
+	<li>Versión: 800x600</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    Boton con problemas de alineacion.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>En Google Chrome con resolución de 800x600, el texto dentro del botón "Reservar" aparece cortado, debido a que el tamaño del texto no se ajusta correctamente a la dimensión de la pantalla.</p>
+
+<p><b>Evidencia del error</b>: El texto del botón queda cortado en resoluciones pequeñas.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Resolución de pantalla de 800x600.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación en Google Chrome (800x600).</li>
+	<li>Navegar a la pantalla de reserva y observar el botón "Reservar".</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: El texto del botón se muestra incompleto.</p>
+
+<p><b>Resultado esperado</b>: El texto debe ajustarse correctamente al tamaño del botón en todas las resoluciones.</p>
+
+<p><b>Severidad</b>: Alta (afecta la usabilidad del botón de reserva).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [URDT-1]&nbsp;<a href="https://amluis.atlassian.net/browse/URDT-1">El mapa de navegación no está centrado correctamente en pantalla en Chrome (800x600).</a>
+            <span class="subText">
+               Creada: 10/oct/24                   &nbsp;Actualizada: 16/oct/24
+
+                                    &nbsp;A entregar: 31/oct/24
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">En curso</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10001">Urban routes pruebas de diseño</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_assignee_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10000-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Navegador: Google Chrome</li>
+	<li>Resolución: 800x600</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+                <tr>
+            <td bgcolor="#f0f0f0" width=20% valign=top>
+                <b>Adjuntos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top">
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    Mapa con menu desplegado.png &nbsp;&nbsp;&nbsp;
+                                    <img src="https://amluis.atlassian.net/images/icons/attach/image.gif" height="16" width="16" border="0" alt="Archivo PNG">
+                    Mapa Inicial.png &nbsp;&nbsp;&nbsp;
+                            </td>
+        </tr>
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>En Google Chrome con una resolución de 800x600, el mapa de navegación pierde su centrado cuando se despliega el menú de navegación, creando un espacio en blanco debajo del mapa y afectando la propiedad responsive.</p>
+
+<p><b>Evidencia del error</b>: Al desplegar el menú de navegación, el mapa se desajusta y aparece un espacio en blanco.</p>
+
+<p><b>Precondiciones</b>:</p>
+
+<ol>
+	<li>Usuario ha iniciado sesión en Urban Routes.</li>
+	<li>Resolución de pantalla de 800x600.</li>
+	<li>Menú de navegación plegado inicialmente.</li>
+</ol>
+
+
+<p><b>Pasos a seguir</b>:</p>
+
+<ol>
+	<li>Iniciar la aplicación en Google Chrome (800x600).</li>
+	<li>Desplegar el menú de navegación.</li>
+</ol>
+
+
+<p><b>Resultado actual</b>: El mapa pierde su alineación y queda un espacio en blanco debajo del mismo.</p>
+
+<p><b>Resultado esperado</b>: El mapa debería mantenerse centrado y ajustarse de manera responsiva.</p>
+
+<p><b>Severidad</b>: Media (afecta la experiencia de usuario, pero no impide la funcionalidad principal).</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />Generado a las Thu Jul 10 18:55:02 UTC 2025 por luis Manco usando JIRA 1001.0.0-SNAPSHOT#100286-rev:ca1c7c92cb832b3b938cf8a450c9bbd89d631a8f.
+
+</body>
+</html>
