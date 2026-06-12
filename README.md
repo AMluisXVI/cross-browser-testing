@@ -99,10 +99,6 @@ All 28 bugs documented in `evidence/bug-reports/` with steps to reproduce, envir
 
 ---
 
-### The Professional Story — One Paragraph for Interviews
-
-> "My third project was the first with a cross-browser dimension. I ran the same 65 checks in Chrome 800×600 and Firefox 1920×1080 and found 28 bugs — 2 of which only existed in one environment. If we had tested in only one browser those bugs would have shipped. I deliberately kept it manual because cross-browser visual validation needs human judgment, not scripts. The result: 28 documented bug reports with environment-specific evidence, and a clear demonstration that testing in one browser is not enough."
-
 ---
 
 ## 🇪🇸 Español
@@ -195,6 +191,3 @@ Los 28 bugs documentados en `evidence/bug-reports/` con pasos de reproducción, 
 
 ---
 
-### La Historia Profesional — Un Párrafo para Entrevistas
-
-> "Mi tercer proyecto fue el primero con dimensión cross-browser. Ejecuté los mismos 65 checks en Chrome 800×600 y Firefox 1920×1080 y encontré 28 bugs — 2 de los cuales solo existían en un entorno. Si hubiéramos probado en un solo navegador, esos bugs habrían llegado a producción. Lo mantuve deliberadamente manual porque la validación visual cross-browser necesita juicio humano, no scripts. El resultado: 28 reportes de error documentados con evidencia específica del entorno, y una demostración clara de que probar en un solo navegador no alcanza."
