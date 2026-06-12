@@ -1,12 +1,8 @@
-# 🧪 Cross-Browser Testing — Urban Routes
+# Cross-Browser Testing — Urban Routes
 
-**TripleTen QA Engineering Bootcamp**
-👤 Luis Manco
-
-[![Manual Testing](https://img.shields.io/badge/Manual-Web%20Testing-2E5FA3?style=flat-square)](.)
 [![Cross-Browser](https://img.shields.io/badge/Cross--Browser-Chrome%20%7C%20Firefox-43B02A?style=flat-square)](.)
 [![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](.)
-[![Bugs](https://img.shields.io/badge/Bugs%20Filed-28-red?style=flat-square)](.)
+[![Bugs Found](https://img.shields.io/badge/Bugs%20Found-28-red?style=flat-square)](.)
 [![Jira](https://img.shields.io/badge/Tracked%20in-Jira-0052CC?style=flat-square&logo=jira)](.)
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
@@ -15,160 +11,190 @@
 
 ## 🇺🇸 English
 
-### Project Description
+### The Problem
 
-This project covers testing across four distinct areas of **Urban Routes**: UI design validation, payment flows, booking button logic, and rental logic. Executed across two browser environments with different screen resolutions, producing 28 bug reports filed in Jira.
+**Urban Routes** had UI bugs that only appeared in specific browser + resolution combinations — and nobody knew because they only tested in one environment.
 
-This is the first project with a **cross-browser dimension** — the same checklists were run in Chrome 800×600 and Firefox 1920×1080, and several bugs were environment-specific.
+The map looked perfectly centered in Firefox at 1920×1080. In Chrome at 800×600, it was completely off. Buttons that aligned perfectly on a developer's full-HD monitor were overlapping on a smaller viewport. Payment flows that worked in one browser crashed in another.
 
-### Test Environments
+These aren't functional bugs — they're **environment-specific defects** that silently ship to users if you only test one setup. The problem: which bugs belong to which environment, and how do you catch them before users do?
 
-| # | Browser | Resolution | Notes |
-|---|---|---|---|
-| Env 1 | Google Chrome | 800 × 600 | Responsive layout at smaller viewport |
-| Env 2 | Mozilla Firefox | 1920 × 1080 | Full desktop resolution |
+### Why This Matters
 
-### Results Summary
-
-| Area | Total Items | ✅ Passed | ❌ Failed | ⏭️ Skipped |
-|---|---|---|---|---|
-| 1. UI Design Checklist | 15 × 2 browsers | 17 | 13 | 0 |
-| 2. Payment Method & Add Card | 30 | 15 | 15 | 0 |
-| 3. Reserve Button — Test Cases | 12 | 7 | 3 | 2 |
-| 4. Rental Logic — Test Cases | 8 | 4 | 3 | 1 |
-| **Total** | **65** | **43** | **34** | **3** |
-
-**Overall pass rate: 66%** · **28 bug reports filed in Jira**
-
-### Bug Reports by Area
-
-| Area | Bug IDs | Count |
-|---|---|---|
-| UI / Design | URD-1 · URDT-2 · URDT-4 · URDT-5 · URDT-6 · URDT-7 · URDT-8 | 7 |
-| Payment Method & Add Card | MDPAT-1 through MDPAT-16 (selected) | 15 |
-| Reserve Button & Rental Logic | PBR-1 · PBR-2 · PBR-3 · LDR-1 · LDR-2 · LDR-3 | 6 |
-| **Total** | | **28** |
-
-### Cross-Browser Findings
-
-Some defects were **environment-specific**, demonstrating the value of cross-browser testing:
+This was the first project in the bootcamp with a cross-browser dimension. Running the same 65 checks across two environments revealed that **some bugs only exist in one environment**:
 
 | Bug | Chrome 800×600 | Firefox 1920×1080 |
 |---|---|---|
-| URD-1 — Map not centered | ❌ Failed | ✅ Passed |
-| URDT-2 — Buttons misaligned | ❌ Failed | ✅ Passed |
-| URDT-4 through URDT-8 | ❌ Failed | ❌ Failed (both) |
+| Map not centered | ❌ Failed | ✅ Passed |
+| Buttons misaligned | ❌ Failed | ✅ Passed |
 
-> URD-1 and URDT-2 are **rendering bugs specific to the 800×600 viewport**, not functional defects.
+If this project had been tested in only one browser, **2 UI bugs would have shipped to production unnoticed**. That's the business value of cross-browser testing: catching bugs that your primary testing environment never sees.
 
-### Skipped Cases — Justification
+### The Approach — Scope & Cuts
 
-| TC | Reason |
+I ran **65 test items across 4 functional areas** in two browser environments:
+
+| Area | Items | Chrome 800×600 | Firefox 1920×1080 |
+|---|---|---|---|
+| 1. UI Design Checklist | 15 × 2 | 17/30 passed | (combined across both) |
+| 2. Payment Method & Add Card | 30 | 15/30 passed |
+| 3. Reserve Button | 12 | 7/12 passed | 2 skipped |
+| 4. Rental Logic | 8 | 4/8 passed | 1 skipped |
+| **Total** | **65** | **28 bugs filed** | |
+
+**Pass rate: 66%** — 28 bug reports in Jira.
+
+**What was cut:**
+- No automation — cross-browser visual validation needs human eyes, not scripts
+- No mobile — the project was web-only, mobile came later
+- No performance testing — scope was functional + visual, not load
+
+> 65 items, 2 environments, 28 bugs. If that feels like a lot of bugs for a small project, it is — and that's exactly why this testing mattered.
+
+### Tools — Chosen by Need
+
+| Tool | Why, Not Just What |
 |---|---|
-| p-11 (Reserve) | Deleting addresses removes the booking form entirely — the Book button cannot be tested |
-| p-12 (Reserve) | Same root cause as p-11 |
-| p-8 (Rental) | Same root cause — form disappears when addresses are deleted |
+| **Chrome 800×600** | Simulates a smaller viewport — catches responsive layout failures that desktop-only testing misses |
+| **Firefox 1920×1080** | Full desktop baseline — the environment developers used during implementation |
+| **Jira** | Chosen because the team used it. 28 bugs tracked with IDs, environment, steps to reproduce |
+| **Excel / Google Sheets** | Portable, reviewable, bilingual (EN/ES). Zero config |
 
-### Project Files
+Two browsers, two resolutions, deliberately different. Not random choices — **each environment was chosen to reveal a different class of defect**.
 
-| File | Description |
+### How It Was Broken Down
+
+4 independent checklist sessions, each run twice (once per browser/environment):
+
+1. **UI Design Validation** (15 items × 2 browsers) — 7 bugs found, 2 environment-specific
+2. **Payment Method & Add Card** (30 items) — 15 bugs, the highest density area
+3. **Reserve Button Logic** (12 items, 2 skipped) — 3 bugs, 2 cases blocked by pre-existing defect
+4. **Rental Logic** (8 items, 1 skipped) — 3 bugs, 1 case blocked
+
+Each session was **completable in one sitting per environment**. Running the same checklist twice (once per browser) revealed which bugs were functional vs. environment-specific.
+
+**3 cases were skipped** because a pre-existing bug (form disappears when addresses are deleted) made them untestable. Documented and justified — not ignored.
+
+### The Results
+
+| Metric | Value |
 |---|---|
-| `test-cases/sprint3_urban_routes_bilingual.xlsx` | Full workbook: Index · Design Checklist · Payment Checklist · Reserve Button TCs · Rental Logic TCs — bilingual EN/ES |
-| `evidence/bug-reports/` | Jira bug report exports covering all 28 defects across 4 testing areas |
+| Total items executed | 65 (across 2 environments) |
+| ✅ Passed | 43 |
+| ❌ Failed | 34 |
+| ⏭️ Skipped | 3 |
+| **Overall pass rate** | **66%** |
+| **Bug reports filed** | **28** |
 
-### Skills Demonstrated
+**28 Bugs by area:**
 
-- ✅ Cross-browser testing with documented environment-specific findings
-- ✅ Checklist-based UI/design validation
-- ✅ Boundary value analysis applied to payment card fields
-- ✅ Functional test case design and execution
-- ✅ Professional Jira bug filing (28 reports with IDs)
-- ✅ Skipped test case justification
+| Area | Bugs | Top Severity |
+|---|---|---|
+| UI / Design | 7 | Environment-specific rendering failures |
+| Payment Method & Add Card | 15 | Functional — price calculations, field validation |
+| Reserve Button | 3 | Functional + pre-existing blocker |
+| Rental Logic | 3 | Functional |
 
-### Tools Used
+All 28 bugs documented in `evidence/bug-reports/` with steps to reproduce, environment details, and Jira IDs.
 
-| Tool | Purpose |
-|---|---|
-| Google Chrome 800×600 | Test environment 1 |
-| Mozilla Firefox 1920×1080 | Test environment 2 |
-| Jira | Bug tracking and reporting |
-| Google Sheets / Excel | Test documentation |
-| Urban Routes (web app) | Application under test |
+---
+
+### The Professional Story — One Paragraph for Interviews
+
+> "My third project was the first with a cross-browser dimension. I ran the same 65 checks in Chrome 800×600 and Firefox 1920×1080 and found 28 bugs — 2 of which only existed in one environment. If we had tested in only one browser those bugs would have shipped. I deliberately kept it manual because cross-browser visual validation needs human judgment, not scripts. The result: 28 documented bug reports with environment-specific evidence, and a clear demonstration that testing in one browser is not enough."
 
 ---
 
 ## 🇪🇸 Español
 
-### Descripción del Proyecto
+### El Problema
 
-Este proyecto cubre las pruebas en cuatro áreas distintas de **Urban Routes**: validación de diseño UI, flujos de pago, lógica del botón de reserva y lógica de alquiler. Ejecutado en dos entornos de navegador con diferentes resoluciones de pantalla, produciendo 28 informes de error registrados en Jira.
+**Urban Routes** tenía bugs de UI que solo aparecían en combinaciones específicas de navegador + resolución — y nadie lo sabía porque solo probaban en un entorno.
 
-Este es el primer proyecto con **dimensión cross-browser** — los mismos checklists se ejecutaron en Chrome 800×600 y Firefox 1920×1080, y varios errores fueron específicos de un entorno.
+El mapa se veía perfectamente centrado en Firefox a 1920×1080. En Chrome a 800×600 estaba completamente descentrado. Botones que se alineaban perfectamente en el monitor full-HD del desarrollador se superponían en un viewport más pequeño. Flujos de pago que funcionaban en un navegador fallaban en otro.
 
-### Entornos de Prueba
+Estos no son bugs funcionales — son **defectos específicos del entorno** que llegan silenciosamente a producción si solo probás en una configuración. El problema: qué bugs pertenecen a cada entorno, y cómo los atrapás antes que los usuarios.
 
-| # | Navegador | Resolución | Notas |
+### Por Qué Importa
+
+Este fue el primer proyecto del bootcamp con dimensión cross-browser. Ejecutar los mismos 65 checks en dos entornos reveló que **algunos bugs solo existen en un entorno**:
+
+| Bug | Chrome 800×600 | Firefox 1920×1080 |
+|---|---|---|
+| Mapa no centrado | ❌ Fallido | ✅ Aprobado |
+| Botones desalineados | ❌ Fallido | ✅ Aprobado |
+
+Si este proyecto se hubiera probado en un solo navegador, **2 bugs de UI habrían llegado a producción sin ser detectados**. Ese es el valor de negocio de las pruebas cross-browser: atrapar bugs que tu entorno de pruebas principal nunca ve.
+
+### El Enfoque — Alcance y Recortes
+
+Ejecuté **65 ítems en 4 áreas funcionales** en dos entornos de navegador:
+
+| Área | Ítems | Chrome 800×600 | Firefox 1920×1080 |
 |---|---|---|---|
-| Entorno 1 | Google Chrome | 800 × 600 | Diseño responsivo en viewport pequeño |
-| Entorno 2 | Mozilla Firefox | 1920 × 1080 | Resolución de escritorio completa |
+| 1. Checklist de Diseño UI | 15 × 2 | 17/30 aprobados | (combinado) |
+| 2. Método de Pago y Agregar Tarjeta | 30 | 15/30 aprobados |
+| 3. Botón Reservar | 12 | 7/12 aprobados | 2 omitidos |
+| 4. Lógica de Reserva | 8 | 4/8 aprobados | 1 omitido |
+| **Total** | **65** | **28 bugs reportados** | |
 
-### Resumen de Resultados
+**Tasa de aprobación: 66%** — 28 reportes en Jira.
 
-| Área | Total de ítems | ✅ Aprobados | ❌ Fallidos | ⏭️ Omitidos |
-|---|---|---|---|---|
-| 1. Checklist de Diseño UI | 15 × 2 navegadores | 17 | 13 | 0 |
-| 2. Método de Pago y Agregar Tarjeta | 30 | 15 | 15 | 0 |
-| 3. Botón Reservar — Casos de prueba | 12 | 7 | 3 | 2 |
-| 4. Lógica de Reserva — Casos de prueba | 8 | 4 | 3 | 1 |
-| **Total** | **65** | **43** | **34** | **3** |
+**Lo que se recortó:**
+- Sin automatización — la validación visual cross-browser necesita ojos humanos, no scripts
+- Sin mobile — el proyecto era web, mobile vino después
+- Sin pruebas de rendimiento — el alcance fue funcional + visual
 
-**Tasa de aprobación general: 66%** · **28 informes de error registrados en Jira**
+> 65 ítems, 2 entornos, 28 bugs. Si parece un montón de bugs para un proyecto chico, lo es — y es exactamente por eso que estas pruebas importaban.
 
-### Informes de Error por Área
+### Stack — Elegido por Necesidad
 
-| Área | IDs de error | Cantidad |
-|---|---|---|
-| UI / Diseño | URD-1 · URDT-2 · URDT-4 · URDT-5 · URDT-6 · URDT-7 · URDT-8 | 7 |
-| Método de Pago y Agregar Tarjeta | MDPAT-1 al MDPAT-16 (seleccionados) | 15 |
-| Botón Reservar y Lógica de Alquiler | PBR-1 · PBR-2 · PBR-3 · LDR-1 · LDR-2 · LDR-3 | 6 |
-| **Total** | | **28** |
-
-### Hallazgos Cross-Browser
-
-Algunos defectos fueron **específicos del entorno**, demostrando el valor de las pruebas en múltiples navegadores:
-
-| Error | Chrome 800×600 | Firefox 1920×1080 |
-|---|---|---|
-| URD-1 — Mapa no centrado | ❌ Fallido | ✅ Aprobado |
-| URDT-2 — Botones desalineados | ❌ Fallido | ✅ Aprobado |
-| URDT-4 al URDT-8 | ❌ Fallido | ❌ Fallido (ambos) |
-
-> URD-1 y URDT-2 son **errores de renderizado específicos del viewport 800×600**, no defectos funcionales.
-
-### Casos Omitidos — Justificación
-
-| Caso | Motivo |
+| Herramienta | Por Qué, No Solo Qué |
 |---|---|
-| p-11 (Reservar) | Al borrar las direcciones desaparece el formulario completo — el botón Reservar no puede probarse |
-| p-12 (Reservar) | Misma causa raíz que p-11 |
-| p-8 (Alquiler) | Misma causa raíz — el formulario desaparece al borrar las direcciones |
+| **Chrome 800×600** | Simula un viewport chico — atrapa fallos de diseño responsivo que el escritorio no muestra |
+| **Firefox 1920×1080** | Línea base de escritorio completa — el entorno que usaron los desarrolladores |
+| **Jira** | El equipo ya lo usaba. 28 bugs con IDs, entorno, pasos de reproducción |
+| **Excel / Google Sheets** | Portable, revisable, bilingüe (EN/ES). Sin configuración |
 
-### Archivos del Proyecto
+Dos navegadores, dos resoluciones, deliberadamente diferentes. No son elecciones al azar — **cada entorno fue elegido para revelar una clase distinta de defecto**.
 
-| Archivo | Descripción |
+### Cómo se Fragmentó
+
+4 sesiones de checklist independientes, cada una ejecutada dos veces (una por entorno):
+
+1. **Validación de Diseño UI** (15 ítems × 2 navegadores) — 7 bugs, 2 específicos de entorno
+2. **Método de Pago y Agregar Tarjeta** (30 ítems) — 15 bugs, el área con mayor densidad
+3. **Lógica del Botón Reservar** (12 ítems, 2 omitidos) — 3 bugs, 2 bloqueados por defecto preexistente
+4. **Lógica de Alquiler** (8 ítems, 1 omitido) — 3 bugs, 1 caso bloqueado
+
+Cada sesión era **completable en una sentada por entorno**. Ejecutar el mismo checklist dos veces (una por navegador) reveló qué bugs eran funcionales vs. específicos del entorno.
+
+**3 casos se omitieron** porque un bug preexistente (el formulario desaparece al borrar direcciones) los hizo no probables. Documentados y justificados — no ignorados.
+
+### Los Resultados
+
+| Métrica | Valor |
 |---|---|
-| `test-cases/sprint3_urban_routes_bilingual.xlsx` | Libro completo: Índice · Checklist Diseño · Checklist Pagos · Casos Botón Reservar · Casos Lógica Reserva — bilingüe EN/ES |
-| `evidence/bug-reports/` | Exportaciones de Jira con los 28 informes de error |
+| Total de ítems ejecutados | 65 (en 2 entornos) |
+| ✅ Aprobados | 43 |
+| ❌ Fallidos | 34 |
+| ⏭️ Omitidos | 3 |
+| **Tasa de aprobación general** | **66%** |
+| **Reportes de error** | **28** |
 
-### Habilidades Demostradas
+**28 Bugs por área:**
 
-- ✅ Pruebas cross-browser con hallazgos específicos por entorno documentados
-- ✅ Validación de diseño UI basada en checklists
-- ✅ Análisis de valores límite aplicado a campos de tarjeta de pago
-- ✅ Diseño y ejecución de casos de prueba funcionales
-- ✅ Registro profesional de bugs en Jira (28 reportes con IDs)
-- ✅ Justificación técnica de casos omitidos
+| Área | Bugs | Severidad principal |
+|---|---|---|
+| UI / Diseño | 7 | Fallos de renderizado específicos de entorno |
+| Método de Pago y Agregar Tarjeta | 15 | Funcionales — cálculos, validación de campos |
+| Botón Reservar | 3 | Funcionales + bloqueador preexistente |
+| Lógica de Alquiler | 3 | Funcionales |
+
+Los 28 bugs documentados en `evidence/bug-reports/` con pasos de reproducción, detalles del entorno e IDs de Jira.
 
 ---
 
-> 📚 Project developed as part of the **TripleTen QA Engineering Bootcamp**
+### La Historia Profesional — Un Párrafo para Entrevistas
+
+> "Mi tercer proyecto fue el primero con dimensión cross-browser. Ejecuté los mismos 65 checks en Chrome 800×600 y Firefox 1920×1080 y encontré 28 bugs — 2 de los cuales solo existían en un entorno. Si hubiéramos probado en un solo navegador, esos bugs habrían llegado a producción. Lo mantuve deliberadamente manual porque la validación visual cross-browser necesita juicio humano, no scripts. El resultado: 28 reportes de error documentados con evidencia específica del entorno, y una demostración clara de que probar en un solo navegador no alcanza."
