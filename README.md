@@ -1,15 +1,17 @@
-# Cross-Browser Testing — Urban Routes
+<div align="center">
 
-[![Cross-Browser](https://img.shields.io/badge/Cross--Browser-Chrome%20%7C%20Firefox-43B02A?style=flat-square)](.)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](.)
-[![Bugs Found](https://img.shields.io/badge/Bugs%20Found-28-red?style=flat-square)](.)
-[![Jira](https://img.shields.io/badge/Tracked%20in-Jira-0052CC?style=flat-square&logo=jira)](.)
+<img src=".github/readme/header.svg" width="100%" alt="Cross-Browser Testing — Urban Routes"/>
+
+[![Cross-Browser](https://img.shields.io/badge/Cross--Browser-Chrome%20%7C%20Firefox-43B02A?style=flat-square&labelColor=000000)](.) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](.) [![Bugs Found](https://img.shields.io/badge/Bugs%20Found-28-ff5f56?style=flat-square&labelColor=000000)](.) [![Jira](https://img.shields.io/badge/Tracked%20in-Jira-0052CC?style=flat-square&logo=jira&logoColor=0052CC&labelColor=000000)](.)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | Manual cross-browser and functional testing · Pruebas manuales cross-browser y funcionales |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 3 |
@@ -18,9 +20,9 @@
 | **Result · Resultado** | 28 bugs reported in Jira · 28 bugs reportados en Jira |
 | **Skills · Habilidades** | UI checklists, cross-browser comparison, boundary values, bug reporting · Checklists de UI, comparación entre navegadores, valores límite, reporte de bugs |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -108,11 +110,9 @@ Each session was **completable in one sitting per environment**. Running the sam
 
 All 28 bugs documented in `evidence/bug-reports/` with steps to reproduce, environment details, and Jira IDs.
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
----
-
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -200,9 +200,9 @@ Cada sesión era **completable en una sentada por entorno**. Ejecutar el mismo c
 
 Los 28 bugs documentados en `evidence/bug-reports/` con pasos de reproducción, detalles del entorno e IDs de Jira.
 
----
+<a id="-deliverables--entregables"></a>
+<img src=".github/readme/s04.svg" width="100%" alt="Deliverables · Entregables"/>
 
-## 📂 Deliverables · Entregables
 
 | File · Archivo | What it contains · Qué contiene |
 |---|---|
@@ -211,3 +211,16 @@ Los 28 bugs documentados en `evidence/bug-reports/` con pasos de reproducción, 
 | [`evidence/bug-reports/Método de pago-Agregar tarjeta.doc`](evidence/bug-reports/M%C3%A9todo%20de%20pago-Agregar%20tarjeta.doc) | Payment method and add card bugs · Bugs de método de pago y agregar tarjeta |
 | [`evidence/bug-reports/pruebas botón Reservar.doc`](evidence/bug-reports/pruebas%20bot%C3%B3n%20Reservar.doc) | Reserve button bugs · Bugs del botón Reservar |
 | [`evidence/bug-reports/Logica de reserva.doc`](evidence/bug-reports/Logica%20de%20reserva.doc) | Rental logic bugs · Bugs de la lógica de reserva |
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
