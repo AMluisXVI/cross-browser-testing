@@ -7,6 +7,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | Manual cross-browser and functional testing · Pruebas manuales cross-browser y funcionales |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 3 |
+| **Tools · Herramientas** | Chrome 800×600, Firefox 1920×1080, DevTools, Jira, Excel |
+| **Scope · Alcance** | 65 test items, 80 executions in 2 environments · 65 ítems, 80 ejecuciones en 2 entornos |
+| **Result · Resultado** | 28 bugs reported in Jira · 28 bugs reportados en Jira |
+| **Skills · Habilidades** | UI checklists, cross-browser comparison, boundary values, bug reporting · Checklists de UI, comparación entre navegadores, valores límite, reporte de bugs |
+
 ---
 
 ## 🇺🇸 English
@@ -42,7 +53,7 @@ I ran **65 test items across 4 functional areas** in two browser environments:
 | 4. Rental Logic | 8 | 4/8 passed | 1 skipped |
 | **Total** | **65** | **28 bugs filed** | |
 
-**Pass rate: 66%** — 28 bug reports in Jira.
+**Pass rate: 56%** (43 of 77 executed checks) — 28 bug reports in Jira.
 
 **What was cut:**
 - No automation — cross-browser visual validation needs human eyes, not scripts
@@ -79,11 +90,11 @@ Each session was **completable in one sitting per environment**. Running the sam
 
 | Metric | Value |
 |---|---|
-| Total items executed | 65 (across 2 environments) |
+| Test items | 65 (80 executions across 2 environments) |
 | ✅ Passed | 43 |
 | ❌ Failed | 34 |
 | ⏭️ Skipped | 3 |
-| **Overall pass rate** | **66%** |
+| **Pass rate (executed)** | **56%** (43 of 77) |
 | **Bug reports filed** | **28** |
 
 **28 Bugs by area:**
@@ -134,7 +145,7 @@ Ejecuté **65 ítems en 4 áreas funcionales** en dos entornos de navegador:
 | 4. Lógica de Reserva | 8 | 4/8 aprobados | 1 omitido |
 | **Total** | **65** | **28 bugs reportados** | |
 
-**Tasa de aprobación: 66%** — 28 reportes en Jira.
+**Tasa de aprobación: 56%** (43 de 77 comprobaciones ejecutadas) — 28 reportes en Jira.
 
 **Lo que se recortó:**
 - Sin automatización — la validación visual cross-browser necesita ojos humanos, no scripts
@@ -171,11 +182,11 @@ Cada sesión era **completable en una sentada por entorno**. Ejecutar el mismo c
 
 | Métrica | Valor |
 |---|---|
-| Total de ítems ejecutados | 65 (en 2 entornos) |
+| Ítems de prueba | 65 (80 ejecuciones en 2 entornos) |
 | ✅ Aprobados | 43 |
 | ❌ Fallidos | 34 |
 | ⏭️ Omitidos | 3 |
-| **Tasa de aprobación general** | **66%** |
+| **Tasa de aprobación (ejecutados)** | **56%** (43 de 77) |
 | **Reportes de error** | **28** |
 
 **28 Bugs por área:**
@@ -191,3 +202,12 @@ Los 28 bugs documentados en `evidence/bug-reports/` con pasos de reproducción, 
 
 ---
 
+## 📂 Deliverables · Entregables
+
+| File · Archivo | What it contains · Qué contiene |
+|---|---|
+| [`test-cases/sprint3_urban_routes_bilingual.xlsx`](test-cases/sprint3_urban_routes_bilingual.xlsx) | Bilingual workbook: checklists, test cases and execution summary · Libro bilingüe: checklists, casos y resumen de ejecución |
+| [`evidence/bug-reports/Urban routes pruebas de diseño.doc`](evidence/bug-reports/Urban%20routes%20pruebas%20de%20dise%C3%B1o.doc) | UI design bugs · Bugs de diseño de UI |
+| [`evidence/bug-reports/Método de pago-Agregar tarjeta.doc`](evidence/bug-reports/M%C3%A9todo%20de%20pago-Agregar%20tarjeta.doc) | Payment method and add card bugs · Bugs de método de pago y agregar tarjeta |
+| [`evidence/bug-reports/pruebas botón Reservar.doc`](evidence/bug-reports/pruebas%20bot%C3%B3n%20Reservar.doc) | Reserve button bugs · Bugs del botón Reservar |
+| [`evidence/bug-reports/Logica de reserva.doc`](evidence/bug-reports/Logica%20de%20reserva.doc) | Rental logic bugs · Bugs de la lógica de reserva |
